@@ -200,8 +200,8 @@ multi-agent-colab/
 ### 1. Environment Configuration
 Clone the repository and set up your environment variables:
 ```bash
-git clone https://github.com/vedishchawla/multi-agent-colab.git
-cd multi-agent-colab
+git clone https://github.com/dolly-balwani/CollaborAI-Studio.git
+cd CollaborAI-Studio
 
 # Copy the configuration template
 cp .env.example .env
